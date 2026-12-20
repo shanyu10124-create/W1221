@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>〈標籤〉｜蔡姍妤的作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #4a5d6e;
+      --accent-soft: #eef2f5;
+      --bg: #f9f9f7;
+      --card-bg: #ffffff;
+      --text-main: #222222;
+      --text-secondary: #4f5459;
+      --text-muted: #767b80;
+      --border: #e6e6e1;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg); color: var(--text-main);
+      line-height: 1.85; font-size: 16px; letter-spacing: 0.02em; padding-bottom: 72px;
+    }
+    .container { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background-color: rgba(255, 255, 255, 0.94); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; height: 56px; gap: 16px; }
+    .back-link {
+      color: var(--accent); text-decoration: none; font-size: 0.92rem; font-weight: 500;
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 6px;
+    }
+    .back-link:hover { background-color: var(--accent-soft); }
+    .topbar-title { font-size: 0.92rem; color: var(--text-muted); }
+
+    header { padding: 48px 0 36px; text-align: center; }
+    .book-label { display: inline-block; color: var(--accent); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.12em; margin-bottom: 10px; }
+    h1.book-title { font-family: 'Noto Serif TC', serif; font-size: 2.1rem; font-weight: 600; color: var(--text-main); margin-bottom: 12px; letter-spacing: 0.04em; }
+    .book-hint { font-size: 0.9rem; color: var(--text-muted); }
+
+    .pages-list { display: flex; flex-direction: column; gap: 28px; margin-top: 12px; }
+    .page-card { background-color: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03); }
+    .page-card img { display: block; width: 100%; height: auto; }
+    .page-footer { padding: 10px 18px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; color: var(--text-muted); background-color: #fcfcfb; }
+
+    .bottom-actions { display: flex; justify-content: center; gap: 16px; margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .btn { display: inline-block; padding: 10px 22px; border-radius: 6px; font-size: 0.92rem; font-weight: 500; text-decoration: none; }
+    .btn-primary { background-color: var(--accent); color: #ffffff; }
+    .btn-secondary { background-color: #ffffff; color: var(--text-main); border: 1px solid var(--border); }
+    @media (max-width: 768px) {
+      .container { padding: 0 16px; }
+      header { padding: 36px 0 24px; }
+      h1.book-title { font-size: 1.65rem; }
+      .pages-list { gap: 20px; }
+      .topbar-title { display: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="back-link" href="notes.html">← 返回文字創作與日常札記</a>
+      <span class="topbar-title">文字創作 · 〈標籤〉</span>
+    </div>
+  </nav>
+  <main class="container">
+    <header>
+      <div class="book-label">文字創作 · 02</div>
+      <h1 class="book-title">〈標籤〉</h1>
+      <p class="book-hint">向下捲動即可依序閱讀完整手寫稿（共 2 頁）</p>
+    </header>
+    <section class="pages-list" aria-label="手寫稿內容">
+      <figure class="page-card"><img src="note-03-pages/page-01.png" alt="〈標籤〉第 1 頁" loading="eager"><figcaption class="page-footer"><span>〈標籤〉</span><span>01 / 02</span></figcaption></figure>
+      <figure class="page-card"><img src="note-03-pages/page-02.png" alt="〈標籤〉第 2 頁" loading="lazy"><figcaption class="page-footer"><span>〈標籤〉</span><span>02 / 02</span></figcaption></figure>
+    </section>
+    <div class="bottom-actions">
+      <a class="btn btn-primary" href="notes.html">← 返回文字創作與日常札記</a>
+      <a class="btn btn-secondary" href="#top">回到最上方 ↑</a>
+    </div>
+  </main>
+</body>
+</html>

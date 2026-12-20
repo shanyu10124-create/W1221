@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>最好的禮物｜蔡姍妤的作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #4a5d6e;
+      --accent-soft: #eef2f5;
+      --bg: #f9f9f7;
+      --card-bg: #ffffff;
+      --text-main: #222222;
+      --text-secondary: #3f4448;
+      --text-muted: #767b80;
+      --border: #e6e6e1;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 2;
+      font-size: 16.5px;
+      letter-spacing: 0.03em;
+      padding-bottom: 72px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 56px;
+      gap: 16px;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .back-link:hover {
+      background-color: var(--accent-soft);
+    }
+
+    .topbar-title {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 56px 52px;
+      margin-top: 40px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    }
+
+    .article-label {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      margin-bottom: 12px;
+    }
+
+    header.article-header {
+      text-align: center;
+      padding-bottom: 32px;
+      margin-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1.article-title {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 12px;
+      letter-spacing: 0.06em;
+    }
+
+    .article-meta {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .article-body {
+      font-family: 'Noto Serif TC', serif;
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      line-height: 2.1;
+    }
+
+    .article-body p {
+      margin-bottom: 1.4em;
+      text-indent: 2em;
+    }
+
+    .article-body p.epigraph {
+      text-indent: 0;
+      text-align: center;
+      color: var(--text-main);
+      font-weight: 500;
+      margin-bottom: 2em;
+    }
+
+    .article-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .bottom-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .article-card {
+        padding: 36px 24px;
+        margin-top: 24px;
+      }
+
+      h1.article-title {
+        font-size: 1.7rem;
+      }
+
+      .article-body {
+        font-size: 1rem;
+        line-height: 2;
+      }
+
+      .topbar-title {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="competitions.html">← 返回參賽作品</a>
+      <span class="topbar-title">徵文比賽作品 · 最好的禮物</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <article class="article-card">
+      <header class="article-header">
+        <div class="article-label">WORK 02 · 徵文比賽作品</div>
+        <h1 class="article-title">最好的禮物</h1>
+        <p class="article-meta">作者／蔡姍妤</p>
+      </header>
+
+      <div class="article-body">
+        <p class="epigraph">「最圓滿的和解，是自己接住自己。」</p>
+
+        <p>這是某個再次被孤獨淹沒的夜裡，在我舊日記本中所讀到的。不記得當初為何寫下它，也不太記得那次夜晚為何翻開塵封的足跡。只記得，是那份念舊催生了這份禮物的誕生。</p>
+
+        <p>為了準備這份禮物，我化身成挑剔的顧客，在各大網路論壇及網站間徘徊，心中反覆斟酌：哪一家診所能真正理解我的困惑？哪一處空間能讓我安心卸下多年未解的重擔？這份期待與緊張，宛如在古著店尋找既有特色又合身的絕版服飾。然而，這間特殊的「禮品店」並不在繁華的商圈，而是一家位在路邊的身心科診所；我所挑選的禮物也並非精美的飾品，而是一次與專業身心科醫師的對談，以及解開一個被延遲了二十年的真相。我跨越了那道名為「偏見」的門檻，給那在黑暗中受困多年的女孩一份名為「理解」的寬恕。</p>
+
+        <p>在二十歲生日倒數的兩個月，我突然意識到：年齡即將邁入二字頭，我卻仍未真正了解過自己。這個念頭像隱形的時鐘發出了震耳欲聾的滴答聲使我焦慮不已。我對自己的困惑無法給出解釋，對於全力以赴卻仍失敗收場的輪迴更無法釋懷。就在一次挫敗的小考結束後，我撥打了預約電話，顫聲問到：「請問有看成人 ADHD 嗎？我想預約……」收到第一家診所額滿的回覆時，我無力地想著：難道我連認識自己的機會都沒有嗎？隔天下午，經歷了連續七節靈魂出竅、無法接收訊息的課程後，這份挫敗打敗了我的懦弱。我打給第二間診所，而這一次，我成功預約了。那通電話，就是勇氣包裹而成的禮物盒。</p>
+
+        <p>候診室的白色牆面與柔和燈光平靜得近乎日常。而真正的考驗，是獨自走入診間；可怕的從來不是空間，而是我心中對真相的恐懼。當我一坐在醫師面前，便開始將我二十年來散落一地、自始至終拼不起來的人生碎片，一股腦地全都傾倒在醫師面前，急迫地祈求有個人能幫助我拼湊出完整輪廓。醫師耐心聆聽，提問、說明、安排評估與治療，給我一條踏實向前的道路。走出診間時，我忽然泛起一抹微笑——原來這和看感冒差不多，而唯一的不同是：這次，我選擇正視自己的傷口。</p>
+
+        <p>而後是漫長的等待，迎來了評估日。評估當下，這世界安靜得只剩下我的呼吸聲以及心跳聲。我盯著電腦上的圖案、手心冒汗，我努力想答對每一題，想表現得「正常」且精明，彷彿只要這次測驗數據優異，就能拿到正常世界的入場券、就能消除某種孤單。然而越是渴望證明自己無瑕，答錯的提示就越顯得刺眼。那一刻我才意識到：我既渴望獨特，又害怕被當作例外。</p>
+
+        <p>而一週後，在二十歲生日前夕接下了那份報告：我確診為 ADHD 患者。</p>
+
+        <p>對我而言確診並不是晴天霹靂，而是一封遲來的明信片。它替我安慰了過去那些力不從心的失落；替我那傷痕累累的童年辯護；也替我將無數次的自責劃下句點。確診當天，我買了一塊小蛋糕，慶祝著這一切的艱辛終於「被看見」。確診後，我開始規律服藥與諮商。在治療的過程中，我第一次真正「聽」進一堂課，第一次發現世界並沒有想像中那麼具有敵意。那些曾被視為絆腳石的特質，也逐漸顯露另一種面貌——敏銳、創造力、對細節的執著，正逐漸化為翅膀助我一臂之力，向前飛翔。我終於明白，這份報告並不是宣判，而是禮物。</p>
+
+        <p>禮物總有贈與人與收件人。贈與人，是即將二十歲、決定面對自己的我；收件人，是過去二十年間不斷懷疑自己的我；而真正長久受益的，則是未來的我。最好的禮物，不是逃避真實的自我，而是學會接納真實的自我。</p>
+
+        <p>願我能將這份曾被稱作負擔的特質，轉化為屬於我的步伐；願我能把走過的傷痕化為溫柔，讓更多在黑暗中摸索的人知道，他們並不孤單。如果有一天，我也能對他人遞出這樣一份「理解」，那麼這份溫柔便會泛起漣漪，成為我給予這世界最好的禮物。</p>
+      </div>
+    </article>
+
+    <div class="bottom-actions">
+      <a class="btn btn-primary" href="competitions.html">← 返回參賽作品</a>
+      <a class="btn btn-secondary" href="#top">回到最上方 ↑</a>
+    </div>
+
+    <footer>
+      <p>© 蔡姍妤的作品集 · 感謝老師撥冗檢閱</p>
+    </footer>
+  </main>
+
+</body>
+</html>

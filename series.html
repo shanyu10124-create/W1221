@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>系列繪本｜蔡姍妤的作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #4a5d6e;
+      --accent-soft: #eef2f5;
+      --bg: #f9f9f7;
+      --card-bg: #ffffff;
+      --text-main: #222222;
+      --text-secondary: #4f5459;
+      --text-muted: #767b80;
+      --border: #e6e6e1;
+      --radius: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.85;
+      font-size: 16px;
+      letter-spacing: 0.02em;
+      padding-bottom: 72px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* 頂部固定導覽列 */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 56px;
+      gap: 16px;
+    }
+
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    .back-link:hover {
+      background-color: var(--accent-soft);
+    }
+
+    .topbar-title {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    header {
+      padding: 52px 0 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 44px;
+    }
+
+    .page-label {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      margin-bottom: 10px;
+    }
+
+    h1.page-title {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+    }
+
+    .page-desc {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      max-width: 640px;
+    }
+
+    /* 三本繪本卡片格線 */
+    .series-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .book-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .book-card-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .book-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .book-card-num {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+    }
+
+    .book-card-body {
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #fcfcfb;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+    }
+
+    .book-card-body img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+    }
+
+    .book-placeholder {
+      width: 100%;
+      height: 100%;
+      border: 1px dashed #d6d6d0;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .book-placeholder strong {
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .book-card-note {
+      padding: 14px 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-top: auto;
+    }
+
+    .read-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--accent);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .read-link:hover {
+      text-decoration: underline;
+    }
+
+    .status-tag {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 64px;
+      padding-top: 28px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 768px) {
+      .series-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      header {
+        padding: 36px 0 28px;
+      }
+
+      h1.page-title {
+        font-size: 1.75rem;
+      }
+
+      .topbar-title {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="back-link" href="competitions.html">← 返回參賽作品</a>
+      <span class="topbar-title">作品一 · 系列繪本</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header>
+      <div class="page-label">WORK 01 · 系列繪本</div>
+      <h1 class="page-title">小小探險家 系列繪本</h1>
+      <p class="page-desc">文／蔡姍妤 · 圖／許恩珈。本系列共包含三本繪本，點擊已開放的作品即可進入電子繪本頁面閱讀。</p>
+    </header>
+
+    <section class="series-grid" aria-label="系列繪本清單">
+      <!-- 繪本 1：動物園篇 -->
+      <article class="book-card">
+        <div class="book-card-header">
+          <h2 class="book-card-title">《動物園篇》</h2>
+          <span class="book-card-num">01</span>
+        </div>
+        <a href="work1.html" class="book-card-body" style="text-decoration: none;">
+          <img src="work1-cover.jpg" alt="小小探險家《動物園篇》封面" loading="lazy">
+        </a>
+        <div class="book-card-note">
+          <p>完整 15 頁電子繪本，往下捲動即可閱讀。</p>
+          <a class="read-link" href="work1.html">閱讀完整繪本 →</a>
+        </div>
+      </article>
+
+      <!-- 繪本 2：日常生活篇 -->
+      <article class="book-card">
+        <div class="book-card-header">
+          <h2 class="book-card-title">《日常生活篇》</h2>
+          <span class="book-card-num">02</span>
+        </div>
+        <a href="work1-daily.html" class="book-card-body" style="text-decoration: none;">
+          <img src="work1-daily-cover.jpg" alt="小小探險家《日常生活篇》封面" loading="lazy">
+        </a>
+        <div class="book-card-note">
+          <p>完整 16 頁電子繪本，往下捲動即可閱讀。</p>
+          <a class="read-link" href="work1-daily.html">閱讀完整繪本 →</a>
+        </div>
+      </article>
+
+      <!-- 繪本 3：跳蚤市場篇 -->
+      <article class="book-card">
+        <div class="book-card-header">
+          <h2 class="book-card-title">《跳蚤市場篇》</h2>
+          <span class="book-card-num">03</span>
+        </div>
+        <a href="work1-flea.html" class="book-card-body" style="text-decoration: none;">
+          <img src="work1-flea-cover.jpg" alt="小小探險家《跳蚤市場篇》封面" loading="lazy">
+        </a>
+        <div class="book-card-note">
+          <p>完整 14 頁電子繪本，往下捲動即可閱讀。</p>
+          <a class="read-link" href="work1-flea.html">閱讀完整繪本 →</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>© 蔡姍妤的作品集 · 感謝老師撥冗檢閱</p>
+    </footer>
+  </main>
+
+</body>
+</html>

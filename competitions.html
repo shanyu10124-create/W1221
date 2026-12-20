@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>參賽作品｜蔡姍妤的作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #4a5d6e;
+      --accent-soft: #eef2f5;
+      --bg: #f9f9f7;
+      --card-bg: #ffffff;
+      --text-main: #222222;
+      --text-secondary: #4f5459;
+      --text-muted: #767b80;
+      --border: #e6e6e1;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.85;
+      font-size: 16px;
+      letter-spacing: 0.02em;
+      padding-bottom: 72px;
+    }
+    .container { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; height: 56px; gap: 16px; }
+    .back-link {
+      color: var(--accent); text-decoration: none; font-size: 0.92rem; font-weight: 500;
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 6px;
+    }
+    .back-link:hover { background-color: var(--accent-soft); }
+    .topbar-title { font-size: 0.92rem; color: var(--text-muted); }
+
+    header {
+      padding: 52px 0 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    .page-label {
+      display: inline-block; color: var(--accent); font-size: 0.82rem; font-weight: 500;
+      letter-spacing: 0.12em; margin-bottom: 10px;
+    }
+    h1.page-title {
+      font-family: 'Noto Serif TC', serif; font-size: 2.1rem; font-weight: 600;
+      color: var(--text-main); margin-bottom: 10px; letter-spacing: 0.04em;
+    }
+    .page-desc { font-size: 0.98rem; color: var(--text-secondary); }
+
+    .works-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .work-card {
+      background-color: var(--card-bg); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+    }
+    .work-card-header {
+      padding: 16px 20px; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    }
+    .work-card-title { font-size: 1.05rem; font-weight: 700; color: var(--text-main); }
+    .work-card-num { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.08em; }
+    .work-card-body {
+      padding: 20px; display: flex; justify-content: center; align-items: center;
+      background-color: #fcfcfb; flex: 1;
+    }
+    .work-card-body img { max-width: 100%; height: auto; border-radius: 6px; display: block; }
+    .work-card-note {
+      padding: 14px 20px; border-top: 1px solid var(--border);
+      font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7;
+    }
+
+    @media (max-width: 768px) {
+      header { padding: 36px 0 24px; margin-bottom: 28px; }
+      h1.page-title { font-size: 1.75rem; }
+      .works-grid { grid-template-columns: 1fr; gap: 20px; }
+      .work-card-body { padding: 16px; }
+      .topbar-title { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="back-link" href="index.html">← 返回首頁</a>
+      <span class="topbar-title">參賽作品</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header>
+      <div class="page-label">CATEGORY 01 · 作品分類</div>
+      <h1 class="page-title">參賽作品</h1>
+      <p class="page-desc">以下集結本人自2024 年至 2026 年間的參賽作品，點擊或捲動即可依序瀏覽。</p>
+    </header>
+
+    <div class="works-grid">
+      <!-- 作品 01 -->
+      <article class="work-card">
+        <div class="work-card-header">
+          <h2 class="work-card-title">系列繪本</h2>
+          <span class="work-card-num">01</span>
+        </div>
+        <a href="series.html" class="work-card-body" style="text-decoration: none;">
+          <img src="series-cover.jpg" alt="小小探險家 系列繪本" loading="lazy">
+        </a>
+        <div class="work-card-note">
+          <p>文／蔡姍妤 · 圖／許恩珈。點進去可查看《動物園篇》、《日常生活篇》、《跳蚤市場篇》三本作品。</p>
+          <p style="margin-top: 8px;"><a href="series.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">查看系列繪本 →</a></p>
+        </div>
+      </article>
+
+      <!-- 作品 02 -->
+      <article class="work-card">
+        <div class="work-card-header">
+          <h2 class="work-card-title">校內徵文比賽冠軍<br>參賽作品：最好的禮物</h2>
+          <span class="work-card-num">02</span>
+        </div>
+        <a href="work2.html" class="work-card-body" style="text-decoration: none;">
+          <img src="work2-cover.png" alt="校內徵文比賽冠軍 參賽作品：最好的禮物" loading="lazy">
+        </a>
+        <div class="work-card-note">
+          <p>文章〈最好的禮物〉收錄於《最好的禮物》<br>ISBN(裝訂方式)：9786269741489 (平裝)</p>
+          <p style="margin-top: 8px;"><a href="work2.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀完整文章 →</a></p>
+        </div>
+      </article>
+
+      <!-- 作品 03 -->
+      <article class="work-card">
+        <div class="work-card-header">
+          <h2 class="work-card-title">校內徵文比賽季軍<br>參賽作品：如果可以回到二〇一六</h2>
+          <span class="work-card-num">03</span>
+        </div>
+        <a href="work3.html" class="work-card-body" style="text-decoration: none;">
+          <img src="work3-cover.png" alt="校內徵文比賽季軍 參賽作品：如果可以回到二〇一六" loading="lazy">
+        </a>
+        <div class="work-card-note">
+          <p>文章〈如果可以回到二〇一六〉收錄於《如果可以回到》<br>ISBN(裝訂方式)：9786269741472 (平裝)</p>
+          <p style="margin-top: 8px;"><a href="work3.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀完整文章 →</a></p>
+        </div>
+      </article>
+
+      <!-- 作品 04 -->
+      <article class="work-card">
+        <div class="work-card-header">
+          <h2 class="work-card-title">新北文學獎投稿作品<br>參賽主題：複寫日常</h2>
+          <span class="work-card-num">04</span>
+        </div>
+        <a href="work4.html" class="work-card-body" style="text-decoration: none;">
+          <img src="work4-cover.png" alt="新北文學獎投稿作品 參賽主題：複寫日常" loading="lazy">
+        </a>
+        <div class="work-card-note">
+          <p>本文為參與新北文學獎之投稿作品，是一次自我挑戰的重要里程碑。</p>
+          <p style="margin-top: 8px;"><a href="work4.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀完整文章 →</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

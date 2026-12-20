@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文字創作與日常札記｜蔡姍妤的作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #4a5d6e;
+      --accent-soft: #eef2f5;
+      --bg: #f9f9f7;
+      --card-bg: #ffffff;
+      --text-main: #222222;
+      --text-secondary: #4f5459;
+      --text-muted: #767b80;
+      --border: #e6e6e1;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.85;
+      font-size: 16px;
+      letter-spacing: 0.02em;
+      padding-bottom: 72px;
+    }
+    .container { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; height: 56px; gap: 16px; }
+    .back-link {
+      color: var(--accent); text-decoration: none; font-size: 0.92rem; font-weight: 500;
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 6px;
+    }
+    .back-link:hover { background-color: var(--accent-soft); }
+    .topbar-title { font-size: 0.92rem; color: var(--text-muted); }
+
+    header {
+      padding: 52px 0 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 44px;
+    }
+    .page-label {
+      display: inline-block; color: var(--accent); font-size: 0.82rem; font-weight: 500;
+      letter-spacing: 0.12em; margin-bottom: 10px;
+    }
+    h1.page-title {
+      font-family: 'Noto Serif TC', serif; font-size: 2.1rem; font-weight: 600;
+      color: var(--text-main); margin-bottom: 10px; letter-spacing: 0.04em;
+    }
+    .page-desc { font-size: 0.98rem; color: var(--text-secondary); }
+
+    section.category-section {
+      margin-bottom: 56px;
+    }
+    .section-header {
+      margin-bottom: 24px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .works-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .work-card {
+      background-color: var(--card-bg); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+    }
+    .work-card-header {
+      padding: 16px 20px; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    }
+    .work-card-title { font-size: 1.05rem; font-weight: 700; color: var(--text-main); }
+    .work-card-num { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.08em; }
+    .work-card-note {
+      padding: 20px; font-size: 0.9rem; color: var(--text-muted); line-height: 1.75;
+    }
+
+    @media (max-width: 768px) {
+      header { padding: 36px 0 24px; margin-bottom: 32px; }
+      h1.page-title { font-size: 1.75rem; }
+      .works-grid { grid-template-columns: 1fr; gap: 20px; }
+      .topbar-title { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="back-link" href="index.html">← 返回首頁</a>
+      <span class="topbar-title">文字創作與日常札記</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header>
+      <div class="page-label">CATEGORY 02 · 作品分類</div>
+      <h1 class="page-title">文字創作與日常札記</h1>
+    </header>
+
+    <!-- 第一區：文字創作 -->
+    <section class="category-section" aria-label="文字創作">
+      <div class="section-header">
+        <h2 class="section-title">文字創作</h2>
+      </div>
+      <div class="works-grid">
+        <article class="work-card">
+          <div class="work-card-header">
+            <h3 class="work-card-title">〈遺書〉</h3>
+            <span class="work-card-num">01</span>
+          </div>
+          <a href="note-01.html" style="display: block; background-color: #ffffff; border-bottom: 1px solid var(--border); overflow: hidden; aspect-ratio: 2 / 1;">
+            <iframe src="handwriting-cover.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" title="手寫簿封面" style="width: 100%; height: 100%; border: none; display: block; pointer-events: none;"></iframe>
+          </a>
+          <div class="work-card-note" style="color: var(--text-secondary);">
+            <p>此篇〈遺書〉創作理念來自高中。在大學時感受到與高中時一樣的負面感受，藉由書寫排除焦慮之餘，也嘗試去和過去進行連結，相互理解。是篇自我療癒的一次書寫。</p>
+            <p style="margin-top: 8px;"><a href="note-01.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀作品 →</a></p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-header">
+            <h3 class="work-card-title">〈標籤〉</h3>
+            <span class="work-card-num">02</span>
+          </div>
+          <a href="note-03.html" style="display: block; background-color: #ffffff; border-bottom: 1px solid var(--border); overflow: hidden; aspect-ratio: 2 / 1;">
+            <iframe src="handwriting-cover.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" title="手寫簿封面" style="width: 100%; height: 100%; border: none; display: block; pointer-events: none;"></iframe>
+          </a>
+          <div class="work-card-note" style="color: var(--text-secondary);">
+            <p>創作理念來自於一次購買經驗。看著商品上粘貼著不怎麼牢固的價錢標籤，進而引發我的書寫動力，成為此篇主題。</p>
+            <p style="margin-top: 8px;"><a href="note-03.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀作品 →</a></p>
+          </div>
+        </article>
+      </div>
+
+      <div class="works-grid" style="margin-top: 28px;">
+        <article class="work-card">
+          <div class="work-card-header">
+            <h3 class="work-card-title">〈性·別〉</h3>
+            <span class="work-card-num">03</span>
+          </div>
+          <a href="note-04.html" style="display: flex; justify-content: center; align-items: center; background-color: #fcfcfb; border-bottom: 1px solid var(--border); padding: 20px; aspect-ratio: 3 / 4; overflow: hidden;">
+            <img src="note-04-cover.png" alt="〈性·別〉封面" style="max-width: 100%; max-height: 100%; height: auto; border-radius: 6px; display: block;" loading="lazy">
+          </a>
+          <div class="work-card-note" style="color: var(--text-secondary);">
+            <p>此篇想法來自於社會議題以及身旁親朋好友。知曉自己親密的人、崇拜的人，對於性別有著不同想法，但不被大眾認同。這樣的事讓我深思，並嘗試以書寫去詮釋我的想法。</p>
+            <p style="margin-top: 8px;"><a href="note-04.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀完整文章 →</a></p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-header">
+            <h3 class="work-card-title">〈寫作與我〉</h3>
+            <span class="work-card-num">04</span>
+          </div>
+          <a href="note-05.html" style="display: flex; justify-content: center; align-items: center; background-color: #fcfcfb; border-bottom: 1px solid var(--border); padding: 20px; aspect-ratio: 3 / 4; overflow: hidden;">
+            <img src="note-05-cover.png" alt="〈寫作與我〉封面" style="max-width: 100%; max-height: 100%; height: auto; border-radius: 6px; display: block;" loading="lazy">
+          </a>
+          <div class="work-card-note" style="color: var(--text-secondary);">
+            <p>此篇是新北文學獎參賽作品的前身。在決定要參賽前我寫了這篇作為隨筆試寫。<br>也許比參賽作品更加直白，但也是如此直接的內容才讓我意識到我是喜歡創作的。這篇也是讓我看見自己對創作是持有好奇心、是無所畏懼的。</p>
+            <p style="margin-top: 8px;"><a href="note-05.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀完整文章 →</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 第二區：日常札記 -->
+    <section class="category-section" aria-label="日常札記">
+      <div class="section-header">
+        <h2 class="section-title">日常札記</h2>
+        <p class="page-desc" style="margin-top: 6px; font-size: 0.92rem; color: var(--text-muted);">真實的平板手寫札記，未進行修飾改編。</p>
+      </div>
+      <div class="works-grid">
+        <article class="work-card">
+          <div class="work-card-header">
+            <h3 class="work-card-title">26.08.08</h3>
+            <span class="work-card-num">01</span>
+          </div>
+          <a href="diary-01.html" style="display: flex; justify-content: center; align-items: center; background-color: #fcfcfb; border-bottom: 1px solid var(--border); padding: 20px;">
+            <img src="diary-cover.png" alt="日常札記封面" style="max-width: 100%; height: auto; border-radius: 6px; display: block;" loading="lazy">
+          </a>
+          <div class="work-card-note" style="color: var(--text-secondary);">
+            <p>選擇這一篇作為作品集，是因為這天是平凡的一天。這樣的日子裡所記錄的文字，顯得更加真摯且樸實，我很喜歡。</p>
+            <p style="margin-top: 8px;"><a href="diary-01.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀札記 →</a></p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-header">
+            <h3 class="work-card-title">家</h3>
+            <span class="work-card-num">02</span>
+          </div>
+          <a href="diary-02.html" style="display: flex; justify-content: center; align-items: center; background-color: #fcfcfb; border-bottom: 1px solid var(--border); padding: 20px;">
+            <img src="diary-cover.png" alt="日常札記封面" style="max-width: 100%; height: auto; border-radius: 6px; display: block;" loading="lazy">
+          </a>
+          <div class="work-card-note" style="color: var(--text-secondary);">
+            <p>對於家的複雜情感一直是我的課題之一，而這篇是我嘗試以旁觀視角觀看自己的課題。除了抒發外，也是一次特別的書寫經驗。</p>
+            <p style="margin-top: 8px;"><a href="diary-02.html" style="color: var(--accent); font-weight: 500; text-decoration: none;">閱讀札記 →</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

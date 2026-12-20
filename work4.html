@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>複寫日常｜蔡姍妤的作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #4a5d6e;
+      --accent-soft: #eef2f5;
+      --bg: #f9f9f7;
+      --card-bg: #ffffff;
+      --text-main: #222222;
+      --text-secondary: #3f4448;
+      --text-muted: #767b80;
+      --border: #e6e6e1;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 2;
+      font-size: 16.5px;
+      letter-spacing: 0.03em;
+      padding-bottom: 72px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 56px;
+      gap: 16px;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .back-link:hover {
+      background-color: var(--accent-soft);
+    }
+
+    .topbar-title {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 56px 52px;
+      margin-top: 40px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    }
+
+    .article-label {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      margin-bottom: 12px;
+    }
+
+    header.article-header {
+      text-align: center;
+      padding-bottom: 32px;
+      margin-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1.article-title {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 12px;
+      letter-spacing: 0.06em;
+    }
+
+    .article-meta {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .article-body {
+      font-family: 'Noto Serif TC', serif;
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      line-height: 2.1;
+    }
+
+    .article-body p {
+      margin-bottom: 1.4em;
+      text-indent: 2em;
+    }
+
+    .article-body p.date-heading {
+      text-indent: 0;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-top: 1.8em;
+      margin-bottom: 1em;
+      letter-spacing: 0.06em;
+    }
+
+    .article-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .bottom-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    @media (max-width: 768px) {
+      .article-card {
+        padding: 36px 24px;
+        margin-top: 24px;
+      }
+
+      h1.article-title {
+        font-size: 1.7rem;
+      }
+
+      .article-body {
+        font-size: 1rem;
+        line-height: 2;
+      }
+
+      .topbar-title {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="competitions.html">← 返回參賽作品</a>
+      <span class="topbar-title">新北文學獎投稿作品 · 複寫日常</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <article class="article-card">
+      <header class="article-header">
+        <div class="article-label">WORK 04 · 新北文學獎投稿作品</div>
+        <h1 class="article-title">複寫日常</h1>
+        <p class="article-meta">作者／蔡姍妤</p>
+      </header>
+
+      <div class="article-body">
+        <p>寫，在語言學中是表達訊息的一種方式；在心理學，利用寫創作出來之物是能看出一個人的思考方向、思考核心、看待世界的角度等等，甚至能從字跡看出一個人的情緒與個性，「寫」就是如此神秘。那對我而言，寫這件事客觀而言確實是種表達，並且是我最為擅長的表達方式；就主觀而論，寫會是引我進入心流的介質，那能讓我到達自由之地。</p>
+
+        <p>我曾懷疑：為何我這麼一個注意力短暫的人，會在寫日記、用文字創作時進入時光隧道？我現在給予的回答是：因為那是我喜歡的行為。我的學校鄰近交流道，也時不時能聽見附近機場的戰鬥機越過的轟隆聲，這日常不過甚至有點惱人的背景音，時常成為我腦海中寫作主題。在創作的那當下，我看起來像是一個人發愣，實則是我在腦海進行一番思考，思考著關於人類庸碌的一生，是否那盲目的剎那，就是我眼前所看見那一輛輛高速行駛的車輛；思考著關於國家與自我，若國家沒有給予人民不憂愁於麵包的環境，那人民是否連夢想都免談？或許是因為敏感的特質讓我對於周遭一切皆有感觸，這點讓人心煩，也讓我感到津津有味。</p>
+
+        <p>那是一次被颱風侵襲的雨夜，發著白光的電腦螢幕對我發出了休憩日將至的信號。我轉身關起房間電燈，開了那小小的檯燈，從書包拿起平板，將課業專用的軟體切至日記專用的軟體，用那接著充電線的觸控筆紀錄了一些文字。</p>
+
+        <p class="date-heading">二〇二五年七月二十六日</p>
+
+        <p>今天是颱風假，我窩在租屋處的被窩裡頭玩了一整天的遊戲機。在遊戲裡的我共度過了兩天：第一天我無止境的捕魚，將魚賣了個好價錢，用那些錢買了些花苗，順利達成設置花園的遊戲任務；第二天我依舊在捕魚、賣錢，這次則是為了達成賺取金幣的遊戲任務。將我拉回現實的是那下午兩點四十五的鬧鐘，那是平時提醒我去上課的重要夥伴，平時我感激它讓我不睡過頭，但今日我卻因為它而感到不舒坦。「難得的放假日不用提醒我要去學校啦……」我在心裡嘟囔著。颱風假帶給我的感受就像是在名為日常的課堂裡偷偷翹課，那種刺激帶給我一絲叛逆的快感。但快感褪去後，我看著遊戲機的畫面思考：我在現實裡過著日復一日的生活，卻又在遊戲裡過著另一個日復一日的生活。像是醒著的夢裡再做一場夢。這都是所謂日常嗎……</p>
+
+        <p>我在遊戲裡捕魚、賺錢、完成任務，就像我在現實裡上課、考試、追逐目標。日復一日的庸碌，無論在遊戲或現實，都像是在藍色的複寫紙一般，將我們的日常不斷複製、貼上，再複製、再貼上……這樣聽起來，生活好像枯燥到讓人感到失望，是個可玩性低的遊戲，自由度再怎麼高依舊成為一款了無新意、乏人問津的作品。不否認生活就像是複寫紙，確實會覺得乏味，但複寫紙有著越是用力書寫，複印痕跡會更明顯的特性。生活也像是複寫紙，有時經歷深刻些，就會烙印出明顯且清晰的痕跡。</p>
+
+        <p>記錄到此，我放下觸控筆看著在一旁的白色遊戲機，再看看貼在牆上的動漫海報、床頭櫃上的漫畫書及專輯，最後目光停留在倒映於電視螢幕中的我，想起了一些過往的日常痕跡。我起身走往放置背包的角落，在一個沾了些許灰塵的背包中翻出了高中時的日記細細品了一番，接著拿起筆接續記錄了些觀後感和一些記憶碎片。</p>
+
+        <p>記得成年那天就是個平凡的星期六。當時隔天就要收假了，我一點想寫功課的心都沒有，但也無法停止對於大考倒數的焦慮，所以當時的我選擇去打開了我國中日記本，想看看以前的我是保持著何種心態去面對大考。那時我看著那稍微稚嫩些的字體和文風，而內文皆是國中時期的我所看到的角度、思考的問題，高中的我竟覺得有些可愛。而現在成年的我看著這俄羅斯娃娃級別的跨時空交流，在最高層的我覺得何止可愛，更是一次相互相愛的證明，也是一次相愛相殺的吐槽大會，畢竟無論是國中時期還是高中時期，那日常所遇的事情在現在的我眼中都是些雞毛蒜皮的小事。以前在乎的人現今已經杳無消息，也有不曾被我記錄的姓名現今卻延伸出不錯的情感，當然也有一群持續與我創造美好記憶的夥伴們直至今日都還與我一同寫下曾經。我想這些被記錄的日常都與外面風雨一樣，明明都是平凡的元素，但只要聚集一起就會讓人無法忘懷。</p>
+
+        <p>「會不會其實所謂有趣，就是不同平凡相碰，就叫做有趣？」我因那天的日記而有了這樣的想法。就像是有位老師和我聊過關於旅行，就是離開自己活膩的地方，去到他人活膩的地方而已。有時為追求生活過得有趣而太用力了，但實際上不用如此刻意，就好比在使用複寫紙時也不是刻意用力於哪些筆畫，但就是有些筆畫會特別清晰、顏色特別深。那些筆畫是我追求的有趣日常，實際的複寫紀錄痕跡告訴我有趣並非刻意之作，更多的是無意之舉。我喜愛閱讀我曾經的日常。那是痕跡，是我用了最擅長的方式呈現有趣；那是溝通，作者知道那唯一的讀者會在不同階段給予那些文字不同的見解與疑惑；那是和解，是成長的我想以最不煽情、最同理的心意去給年幼的她一個擁抱與安慰。那些內容在這幾年間從未修改，依舊是那平凡不已的曾經，只是當年的平凡遇見了此時的平凡，互相修補、相互比較，最後磨平稜角、填補窟窿，成為了新的自己。</p>
+
+        <p>還有關於思考議題與價值觀反思，都是日常的延伸，只是被我複寫成不同的答案。就譬如說活著的意義是什麼？二十歲的日記本中提到：我認為活著是沒有意義的。因為沒有意義，所以人類才會不斷尋找那所謂的意義。我們想去定義它，讓它有個標準好讓我們有個目標可以追尋、可以掌握。但事實就是它沒有任何意義，所以每個人會為這份未知感到害怕，當有這些複雜的情緒與恐慌時，書寫這份意義的筆將準備啟動了；十五歲的日記本中提到：我認為活著是為了死亡。活著就像是排隊，排隊等著死亡。死亡是未知的、恐懼的，而死亡並非只單純於生理死亡，還有一部分是被遺忘。我們害怕被遺忘，所以創造了紀錄，無論是記憶力、傳說、石刻、書寫、印刷，再到謠言、墓碑、族譜、歷史傳記等，人們做很多事情來留下「曾經」。這份努力的痕跡就是活著；十歲的日記本中提到：我認為活著的意義是為了懲罰人類。而相對的死亡就是解放。當時我聽有人會說把生活當作遊戲闖關就好，這樣生活會多很多樂趣，也能從中獲得更多成就。但十歲的我認為如果活著真的是套遊戲，那一定會是款不受歡迎的作品。</p>
+
+        <p>每每從過往的足跡看見我每個時期的價值觀反思，當下會更深思於議題，也會深思於關於價值觀及日常環境的連結。或許日常是變相的重演。我們重演著上周的行程，重演了某個事件的過程，重演了某次經驗的感受；也或許所謂日常，就是咀嚼過往。我們再次思考某件事最終處置方式是否恰當，再次思考某些理念是否合理，再次思考新認知與舊認知是否碰撞。太陽依舊升起，萬物依舊忙碌，而持續改變是我們自己。</p>
+
+        <p>「至少在文字的世界你是自由的，所以請你務必繼續以文字創作。」曾經有位老師對我說過這樣的一句話。在初學寫作因我的思考方式是散發狀的而感到痛苦，但隨著時間成長我了解到，那是天賦，也是病徵。複寫著日常帶給我的這份「痛並快樂著」的矛盾，促使我從鉛筆寫到自動筆，從自動筆寫到黑色原子筆，從黑色原子筆寫到觸控筆，最後成了密麻的螢幕黑點。書寫工具隨著時間慢慢地愈加進步，我也隨著時間重複著書寫的動作，一筆一畫、一字一句地把我的日常、我的宇宙記錄起來。</p>
+
+        <p>這塊天地將一切平庸與庸碌化成羽翼帶我自由飛翔。我將一遍遍重複書寫，一遍遍與過往對話，去創造更多深藍色筆畫，去寫下更多篇日常。這些筆畫最終會聚成一個宇宙，那是屬於我、也屬於文字的自由之地。</p>
+      </div>
+    </article>
+
+    <div class="bottom-actions">
+      <a class="btn btn-primary" href="competitions.html">← 返回參賽作品</a>
+      <a class="btn btn-secondary" href="#top">回到最上方 ↑</a>
+    </div>
+  </main>
+
+</body>
+</html>
